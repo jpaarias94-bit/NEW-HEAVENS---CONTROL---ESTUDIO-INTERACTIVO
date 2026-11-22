@@ -46,3 +46,20 @@ la Gantt; en la app, UI de P2 y P3 juegos.
 **Pendiente al cierre:** evaluación mapuche (30-oct, sin confirmar), SIMCE 4–5 nov, pasos de Juan para reactivar P2, arreglos de código P2 (pedir OK).
 
 Detalle congelado: `bitacora/sesiones/sesion-02.md`.
+
+---
+
+## Sesión 03 — 30-oct-2026 al 22-nov-2026
+
+**Frente principal:** Estudio de Emmanuel. Emmanuel pasó al **4° C** (prof. jefe Enrique Saavedra); la Gantt distingue 4° C / 4° B.
+
+**Hecho:**
+- Gantt v15 → v29 con correos hasta el 22-nov, horario y calendario oficial del 4° C.
+- Apps nuevas: **Repaso Club de los Raros** (libro leído con OCR; Desafío experto y Examen Leyenda), **Metalófono Jingle Bells** (guía del profe tal cual, modo grande, prueba con nota), **Mate en Movimiento**, **Lector Detective**; simulacro del **Lector del Club** (espera «genera código»).
+- **Lab de la Materia** v3 para la prueba del 24-nov (cambios de estado, termómetro, instrumentos, ejemplos frío/calor).
+- 2 simulacros de Lenguaje en PDF (repo `simulacros/`), corregidos con nota; plantilla de imágenes 8 × 8 cm para Inglés.
+
+**Pendiente al cierre:** Ciencias mar 24, Música 23-27, Cs. Sociales jue 26 (derechos del niño), notas por llegar, grupo de apoderados del 4° C, «genera código» del Lector.
+
+Detalle congelado: `bitacora/sesiones/sesion-03.md`.
+
